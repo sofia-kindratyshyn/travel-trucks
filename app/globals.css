@@ -1,0 +1,42 @@
+@import "tailwindcss";
+
+:root {
+  --main: #101828;
+  --text: #475467;
+  --gray: #6c717b;
+  --button: #e44848;
+  --button-hover: #d84343;
+  --rating: #ffc531;
+  --gray-light: #dadde1;
+  --badges: #f2f4f7;
+  --inputs: #f7f7f7;
+  --inside: #ffffff;
+  --red-overline: #d84343;
+  --overline-width: 1px;
+  --body-main-text: font-regular text-[16px] text-[var(--main)] leading-normal text-center;
+  --body-text: "font-medium text-[16px] text-[var(--main)] leading-normal text-center hover:text-red";
+}
+
+@theme inline {
+  --color-background: var(--inside);
+  --font-sans: var(--font-inter-sans);
+}
+
+@layer utilities {
+  .body-main-text {
+    @apply font-normal text-[16px] text-[var(--main)] leading-normal text-center;
+  }
+
+  .body-text {
+    @apply font-medium text-[16px] text-[var(--main)] leading-normal text-center hover:text-[var(--button)] active:text-[var(--button)];
+  }
+
+  .main-animation {
+    @apply transition duration-300 ease-in-out;
+  }
+}
+
+body {
+  background: var(--inside);
+  font-family: var(--font-sans);
+}
