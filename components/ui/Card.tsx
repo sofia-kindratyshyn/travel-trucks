@@ -1,36 +1,7 @@
+import { Track } from "@/app/types";
 import Image from "next/image";
-import { Track } from "../types";
-import Badge from "./ui/Badge";
-import Button from "./ui/Button";
-
-// const features = [
-//   { key: "kitchen", label: "Kitchen", icon: "/sprite.svg#icon-cup-hot" },
-//   { key: "bathroom", label: "Bathroom", icon: "/sprite.svg#icon-bath" },
-//   { key: "AC", label: "AC", icon: "/sprite.svg#icon-wind" },
-//   { key: "TV", label: "TV", icon: "/sprite.svg#icon-tv" },
-//   { key: "radio", label: "Radio", icon: "/sprite.svg#icon-radio" },
-//   {
-//     key: "refrigerator",
-//     label: "Refrigerator",
-//     icon: "/sprite.svg#icon-fridge",
-//   },
-//   { key: "microwave", label: "Microwave", icon: "/sprite.svg#icon-microwave" },
-//   { key: "gas", label: "Gas", icon: "/sprite.svg#icon-gas" },
-//   { key: "water", label: "Water", icon: "/sprite.svg#icon-water" },
-// ];
-
-// {
-//   features.map(
-//     (feature) =>
-//       track[feature.key as keyof Track] && (
-//         <Badge
-//           key={feature.key}
-//           svg={feature.icon}
-//           textContent={feature.label}
-//         />
-//       )
-//   );
-// }
+import Badge from "./Badge";
+import Button from "./Button";
 
 export default function Card({ track }: { track: Track }) {
   if (!track) {
@@ -88,13 +59,13 @@ export default function Card({ track }: { track: Track }) {
               <Badge svg="/sprite.svg#icon-cup-hot" textContent="Kitchen" />
             )}
             <Badge
-              svg="/sprite.svg#icon-cup-hot"
+              svg="/sprite.svg#icon-group"
               textContent={
                 track.engine.charAt(0).toUpperCase() + track.engine.slice(1)
               }
             />
             <Badge
-              svg="/sprite.svg#icon-cup-hot"
+              svg="/sprite.svg#icon-diagram"
               textContent={
                 track.transmission.charAt(0).toUpperCase() +
                 track.transmission.slice(1)

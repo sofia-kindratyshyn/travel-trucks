@@ -1,6 +1,6 @@
 "use client";
-import FeatureBlock from "@/app/components/FeatureBlock";
-import { ReviewsBlock } from "@/app/components/ReviewsBlock";
+import FeatureBlock from "@/components/FeatureBlock";
+import { ReviewsBlock } from "@/components/ReviewsBlock";
 import { Track } from "@/app/types";
 import { getCampersById } from "@/lib/api";
 import { useQuery } from "@tanstack/react-query";
@@ -66,7 +66,7 @@ export default function CatalogDetailsClient({ id }: { id: string }) {
           <ul className="flex gap-10 font-semibold text-[20px] leading-6 text-[var(--main)] cursor-pointer ">
             <li
               onClick={() => {
-                setInfoBlock("feachures");
+                setInfoBlock("features");
               }}
             >
               Features
@@ -80,11 +80,8 @@ export default function CatalogDetailsClient({ id }: { id: string }) {
             </li>
           </ul>
         </div>
-        {infoBlock === "features" ? (
-          <FeatureBlock track={track} />
-        ) : (
-          <ReviewsBlock />
-        )}
+        {infoBlock === "features" && <FeatureBlock track={track} />}
+        {infoBlock === "reviews" && <ReviewsBlock track={track} />}
       </div>
     )
   );

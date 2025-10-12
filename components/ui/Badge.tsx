@@ -6,7 +6,7 @@ export default function Badge({
   svg: string;
 }) {
   return (
-    <li className="flex gap-0.5 bg-[var(--badges)] pt-3 pb-3 pl-4 pr-4 rounded-[100px] w-[max-content]">
+    <li className="flex justify-center items-center gap-0.5 bg-[var(--badges)] pt-3 pb-3 pl-4 pr-4 rounded-[100px] w-[max-content]">
       <svg width={20} height={20}>
         <use href={svg}></use>
       </svg>

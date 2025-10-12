@@ -1,4 +1,4 @@
-import { Track } from "../types";
+import { Track } from "../app/types";
 import BookingForm from "./BookingForm";
 import Badge from "./ui/Badge";
 
