@@ -10,7 +10,7 @@ export default function Badge({
       <svg width={20} height={20}>
         <use href={svg}></use>
       </svg>
-      <p className="font-medium text-[16px] tracking-[1.5] text-[var(--text)]">
+      <p className="font-medium text-[16px] leading-6 text-[var(--main)] mr-0.5">
         {textContent}
       </p>
     </li>

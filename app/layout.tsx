@@ -2,6 +2,7 @@ import type { Metadata } from "next";
 import { Inter } from "next/font/google";
 import "./globals.css";
 import Header from "./components/Header";
+import QueryProvider from "./components/QueryProvider";
 
 const interSans = Inter({
   variable: "--font-inter-sans",
@@ -20,10 +21,12 @@ export default function RootLayout({
 }>) {
   return (
     <html lang="en">
-      <body className={`${interSans.variable} antialiased`}>
-        <Header />
-        {children}
-      </body>
+      <QueryProvider>
+        <body className={`${interSans.variable} antialiased`}>
+          <Header />
+          {children}
+        </body>
+      </QueryProvider>
     </html>
   );
 }

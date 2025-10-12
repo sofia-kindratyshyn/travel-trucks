@@ -2,7 +2,7 @@ import Link from "next/link";
 
 export default function Header() {
   return (
-    <header className="relative flex items-center justify-between pt-6 pb-6 pl-16 pr-16">
+    <header className="relative flex items-center bg-[var(--inputs)] justify-between pt-6 pb-6 pl-16 pr-16">
       <div>
         <Link href={"/"}>
           <svg width={136} height={15}>

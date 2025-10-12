@@ -22,7 +22,7 @@ export default function Home() {
             <p className="font-semibold text-2xl leading-8 text-[var(--inputs)] mb-14">
               You can find everything you want in our catalog
             </p>
-            <Button textContent="View Now" />
+            <Button textContent="View Now" linkHref="/catalog" />
           </div>
         </main>
       </div>

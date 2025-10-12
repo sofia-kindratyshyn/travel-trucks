@@ -28,7 +28,7 @@
   }
 
   .body-text {
-    @apply font-medium text-[16px] text-[var(--main)] leading-normal text-center hover:text-[var(--button)] active:text-[var(--button)];
+    @apply font-medium text-[16px] text-[var(--main)] leading-normal text-center hover:text-[var(--button)] active:text-[var(--button)] focus:text-[var(--button)];
   }
 
   .main-animation {
