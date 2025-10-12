@@ -7,7 +7,7 @@ export async function getCampers({
   searchQuery?: string;
 }) {
   const res = await axios.get(
-    `http://localhost:3000/api/catalog?limit=4&page=${page}${
+    `${process.env.NEXT_PUBLIC_SERVER_URL}/api/catalog?limit=4&page=${page}${
       searchQuery ? `&${searchQuery}` : ""
     }`
   );
@@ -15,6 +15,8 @@ export async function getCampers({
 }
 
 export async function getCampersById(id: string) {
-  const res = await axios.get("http://localhost:3000/api/catalog/" + id);
+  const res = await axios.get(
+    `${process.env.NEXT_PUBLIC_SERVER_URL}/api/catalog/${id}`
+  );
   return res.data;
 }
